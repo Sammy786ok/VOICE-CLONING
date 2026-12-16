@@ -1,5 +1,4 @@
 import os
-import os
 os.environ["COQUI_TOS_AGREED"] = "1"
 import re
 import shutil
