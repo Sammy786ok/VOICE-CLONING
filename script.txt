@@ -1,13 +1,13 @@
-بالکل درست جگہ کھلی ہے! اس وقت آپ اپنی VOICE-CLONING repository کے اندر Create new file والی اسکرین پر موجود ہیں۔
-یہاں سے ہم پہلی file (script.txt) بناتے ہیں، اور اس کے بعد آڈیو (sound) بھی آسانی سے اپلوڈ کر لیں گے۔
-ابھی اس اسکرین پر یہ 3 کام کریں:
- * Name your file... والے خانے میں لکھیں:
-   script.txt
- * Enter file contents here والے بڑے حصے میں اپنا text لکھیں (جو آپ آواز میں سننا چاہتے ہیں)۔
- * سبز بٹن Commit changes... پر کلک کریں، پھر کھلنے والے باکس میں دوبارہ Commit changes دبا دیں۔
-(اس سے آپ کی script.txt file تیار ہو جائے گی۔)
-script.txt بننے کے بعد Sound کیسے اپلوڈ کریں؟
- * script.txt بننے کے بعد واپس VOICE-CLONING کے مین پیج پر جائیں (← Files یا اوپر VOICE-CLONING پر کلک کر کے)۔
- * اس اسکرین پر اوپر دائیں طرف تین نقطوں (⋮) پر کلک کریں اور Desktop site آن کر لیں۔
- * وہاں Add file -> Upload files کا بٹن نظر آ جائے گا؛ اس سے اپنی sound file منتخب کر کے Commit changes کر دیں۔
-ابھی آپ بس script.txt بنا کر Commit changes کر لیں، پھر اگلی file (clone_voice.py) بناتے ہیں!
+Kya aapne kabhi socha hai ke duniya ke kuch sabse bade raaz aaj bhi insani samajh se bahar kyun hain? Hum aisi sadi mein jee rahe hain jahan har cheez ka jawab internet par mil jata hai, lekin phir bhi tareekh ke kuch panne aise hain jin par aaj tak dhool jami hui hai aur koi unhein poori tarah nahi padh saka. Aaj ki is video mein hum ek aise hi pur-asrar muamle par baat karenge jo saalon se logon ke zehnon mein sawalat paida kar raha hai.
+
+Shuruat karte hain us waqt se jab is kahani ki pehli aahat sunai di. Logon ne pehle to ise ek aam si baat samjha, ya shayad kisi afwah ka naam de diya. Lekin jaise jaise waqt aage badha, naye nishanat aur ajeeb waqiat samne aane lage. Kuch jagahon par aisi cheezein mili jinhein dekh kar mahireen bhi hairan reh gaye ke aakhir yeh wahan kaise pahunchin aur inka maqsad kya tha.
+
+Sabse dilchasp baat yeh hai ke jab bhi kisi ne is raaz ki gehrai mein utarne ki koshish ki, to samne ek nayi deewar khadi mili. Kahin zaroori record gayab tha, kahin gawahon ki baatein aapas mein nahi milti thin, aur kahin waqt ke saath saboot hi mit gaye. Is wajah se is kahani ne do hisson mein batna shuru kar diya. Ek hissa kehta hai ke yeh sab ek sadi purani haqeeqat thi jo waqt ke samundar mein kho gayi, jabke doosra hissa isay ek aisi peheli manta hai jiska asli jawab abhi tak chhupa hua hai.
+
+Zara ghaur kijiye ke jab kisi purani tehzeeb ya kisi bade waqaye ka zikr aata hai, to hum aksar sirf wahi dekhte hain jo humein dikhaya jata hai. Lekin asali kahani aksar un chhote chhote isharo mein chhupi hoti hai jinhein aam aankh nazarandaz kar deti hai. Purane naqshe, adhoori tehreerein, aur ajeeb o ghareeb khamoshiyan aksar woh baatein keh jati hain jo koi kitab nahi likh sakti.
+
+Waqt guzarne ke saath is muamle par kai nazariye samne aaye. Kuch logon ne ise qudrati aafat ka nateeja qarar diya, kuch ne insani ghalti ya badalte halaat ko wajah bataya, aur kuch aise bhi thay jo maante hain ke iske peeche koi aisi wajah thi jise aaj tak samjha hi nahi gaya. Har naye daur ne is raaz ko apne andaz mein dekha, lekin koi bhi nazariya ise mukammal taur par khatam nahi kar saka.
+
+Aaj bhi jab koi is kahani ko dobara padhta hai, to uske zehne mein wahi purane sawal ubhar aate hain. Kya waqai sab kuch khatam ho chuka tha, ya kuch nishanat abhi bhi kisi kone mein mehfooz hain jo sahi waqt ka intezar kar rahe hain? Shayad kuch raaz isliye baqi rehte hain taake insaan ka tajassus kabhi na mare aur woh hamesha naye sawal poochhta rahe.
+
+Agar aapko yeh kahani aur iska andaz pasand aaya ho, to apni raye zaroor share kijiye ke aapke khayal mein is raaz ki sabse badi wajah kya ho sakti hai. Agli video mein hum ek aur aise hi ansuni aur dilchasp kahani ke saath milenge. Tab tak ke liye apna khayal rakhiye aur seekhte rahiye.
