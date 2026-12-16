@@ -1,0 +1,13 @@
+بالکل درست جگہ کھلی ہے! اس وقت آپ اپنی VOICE-CLONING repository کے اندر Create new file والی اسکرین پر موجود ہیں۔
+یہاں سے ہم پہلی file (script.txt) بناتے ہیں، اور اس کے بعد آڈیو (sound) بھی آسانی سے اپلوڈ کر لیں گے۔
+ابھی اس اسکرین پر یہ 3 کام کریں:
+ * Name your file... والے خانے میں لکھیں:
+   script.txt
+ * Enter file contents here والے بڑے حصے میں اپنا text لکھیں (جو آپ آواز میں سننا چاہتے ہیں)۔
+ * سبز بٹن Commit changes... پر کلک کریں، پھر کھلنے والے باکس میں دوبارہ Commit changes دبا دیں۔
+(اس سے آپ کی script.txt file تیار ہو جائے گی۔)
+script.txt بننے کے بعد Sound کیسے اپلوڈ کریں؟
+ * script.txt بننے کے بعد واپس VOICE-CLONING کے مین پیج پر جائیں (← Files یا اوپر VOICE-CLONING پر کلک کر کے)۔
+ * اس اسکرین پر اوپر دائیں طرف تین نقطوں (⋮) پر کلک کریں اور Desktop site آن کر لیں۔
+ * وہاں Add file -> Upload files کا بٹن نظر آ جائے گا؛ اس سے اپنی sound file منتخب کر کے Commit changes کر دیں۔
+ابھی آپ بس script.txt بنا کر Commit changes کر لیں، پھر اگلی file (clone_voice.py) بناتے ہیں!
