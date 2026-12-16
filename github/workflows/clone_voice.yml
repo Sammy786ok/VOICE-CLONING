@@ -37,6 +37,7 @@ jobs:
 
       - name: Run voice cloning script
         env:
+        COQUI_TOS_AGREED: "1"
           AUDIO_FILE: ${{ github.event.inputs.audio_file }}
           LANG_CODE: ${{ github.event.inputs.language }}
           OVERRIDE_TEXT: ${{ github.event.inputs.quick_text }}
