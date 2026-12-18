@@ -1,0 +1,41 @@
+name: Voice Cloning Workflow
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  clone-voice:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+      
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      
+      - name: Install Python dependencies
+        run: |
+          pip install --upgrade pip
+          pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install f5-tts librosa soundfile numpy scipy tqdm rich
+      
+      - name: Run Voice Cloner
+        run: |
+          python smart_cloner.py
+      
+      - name: Upload output
+        uses: actions/upload-artifact@v4
+        with:
+          name: cloned-voice
+          path: final_output.wav
+          retention-days: 7
