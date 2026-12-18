@@ -1,0 +1,13 @@
+{
+    "reference_audio": "reference_voice.mp3",
+    "input_text_file": "input_text.txt",
+    "output_file": "final_output.wav",
+    "chunk_duration_seconds": 15,
+    "max_text_chunk_chars": 200,
+    "top_k_chunks": 3,
+    "min_silence_threshold": 0.02,
+    "target_sample_rate": 24000,
+    "language": "urdu",
+    "speed": 1.0,
+    "cleanup_temp_files": true
+}
